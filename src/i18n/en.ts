@@ -201,7 +201,7 @@ export const en: Dict = {
     emailLabel: 'E-mail',
     phoneLabel: 'Phone',
     cta: 'Email me',
-    cvCta: 'Download my resume',
+    cvCta: 'View my resume',
     copy: 'Copy',
     copied: 'Copied!',
   },

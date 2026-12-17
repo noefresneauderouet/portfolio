@@ -65,7 +65,8 @@ const links = [
 
       <a
         href={profile.cv}
-        download
+        target="_blank"
+        rel="noopener"
         class="hidden rounded-full border border-line-strong bg-white/5 px-4 py-1.5 text-xs font-semibold text-body transition-colors duration-300 hover:bg-white/10 sm:block"
       >
         {t.nav.cv}
@@ -110,7 +111,8 @@ const links = [
     </ul>
     <a
       href={profile.cv}
-      download
+      target="_blank"
+      rel="noopener"
       class="mt-5 block rounded-full bg-linear-to-r from-violet to-cyan px-5 py-3 text-center text-sm font-semibold text-white"
     >
       {t.contact.cvCta}

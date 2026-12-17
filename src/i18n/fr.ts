@@ -202,7 +202,7 @@ export const fr = {
     emailLabel: 'E-mail',
     phoneLabel: 'Téléphone',
     cta: 'M’écrire',
-    cvCta: 'Télécharger mon CV',
+    cvCta: 'Voir mon CV',
     copy: 'Copier',
     copied: 'Copié !',
   },
