@@ -4,7 +4,7 @@ export const en: Dict = {
   meta: {
     title: 'Noé Fresneau Derouet — Full-stack web developer',
     description:
-      'Junior full-stack web developer based in Angers, France. React, Next.js, TypeScript, PHP. Looking for a work-study contract for 2026-2027.',
+      'Junior full-stack web developer based in Angers, France, on a work-study contract at Andegave Communication. WordPress, PHP, React, Next.js, TypeScript.',
     langLabel: 'FR',
     langTitle: 'Passer en français',
   },
@@ -18,7 +18,7 @@ export const en: Dict = {
     menu: 'Menu',
   },
   hero: {
-    badge: 'Open to a work-study contract · 2026-2027',
+    badge: 'Work-study at Andegave Communication',
     role: 'Full-stack web developer',
     tagline:
       'Junior, self-driven and curious. I like learning, solving real problems and shipping interfaces that hold up.',
@@ -32,13 +32,13 @@ export const en: Dict = {
     eyebrow: 'About',
     title: 'A bit more than code',
     p1: 'I work independently and I learn fast. What drives me is solving concrete problems and building things — going from a fuzzy need to an application that actually works.',
-    p2: "I'm finishing a Web & Mobile Developer diploma at cefii and moving on to the third year of a Web Development Bachelor at MyDigitalSchool, as an apprentice. I've already shipped a full association website as a freelancer and a messaging PWA in a company.",
+    p2: "I'm in the third year of a bachelor at MyDigitalSchool, working towards the Application Designer & Developer qualification. Since September 2026 I've been an apprentice at Andegave Communication, an agency in Angers, where I build WordPress websites for its clients: custom themes and PHP plugins. Before that, I took the Web & Mobile Developer diploma at cefii, shipped a full association website as a freelancer and built a messaging PWA during an internship.",
     p3: "Away from the keyboard: football in a club since I was a kid, and Rocket League (GC3). Same thing appeals to me in both — keep improving until it gets clean.",
     factsTitle: 'At a glance',
     facts: [
       { label: 'Location', value: 'Angers, France' },
       { label: 'Mobility', value: "Driver's licence" },
-      { label: 'Looking for', value: 'Apprenticeship 2026-2027' },
+      { label: 'Work-study', value: 'Andegave Communication' },
       { label: 'Languages', value: 'French · English' },
     ],
     softTitle: 'Soft skills',
@@ -48,10 +48,10 @@ export const en: Dict = {
   skills: {
     eyebrow: 'Skills',
     title: 'My toolbox',
-    subtitle: 'The tech I use day to day, on client work and in training.',
+    subtitle: 'The tech I use day to day, at work, on projects and in training.',
     groups: {
       frontend: { title: 'Front-end', hint: 'Interfaces, animation, accessibility' },
-      backend: { title: 'Back-end', hint: 'APIs, databases, authentication' },
+      backend: { title: 'Back-end', hint: 'APIs, CMS, databases, authentication' },
       tools: { title: 'Tools', hint: 'Versioning, design, project management' },
       other: { title: 'Other', hint: 'Mobile, real-time, deployment' },
     },
@@ -68,6 +68,17 @@ export const en: Dict = {
     featured: 'Featured',
     stackLabel: 'Stack',
     items: {
+      andegave: {
+        title: 'Custom WordPress websites',
+        context: 'Work-study · Andegave Communication',
+        summary:
+          "Building the agency's client websites on WordPress, from the theme to custom features.",
+        details: [
+          'Custom WordPress themes, built for each client.',
+          'Bespoke PHP plugins to add the features clients need.',
+          "Teamwork on websites for many of the agency's clients, including the Château and zoo of La Bourbansais and the ZooParc de Trégomeur.",
+        ],
+      },
       ateliersangevins: {
         title: 'Ateliers Angevins',
         context: 'Freelance',
@@ -75,7 +86,7 @@ export const en: Dict = {
         details: [
           'Admin area to write articles in Markdown and publish events.',
           'Neon (Postgres) database managed with Prisma, images stored on Cloudinary.',
-          'Hosting and continuous deployment on Vercel.',
+          'Hosting and continuous deployment on Netlify.',
         ],
       },
       epheria: {
@@ -132,9 +143,9 @@ export const en: Dict = {
     sideSubtitle: 'Jobs that taught me rigour, pace and how to deal with customers.',
     items: {
       mds: {
-        title: 'Web Development Bachelor (BSc)',
+        title: 'Bachelor, year 3 · Application Designer & Developer (Bac+3)',
         org: 'MyDigitalSchool',
-        text: 'Third year of the web development bachelor, as an apprentice.',
+        text: "Third year of the bachelor as an apprentice at Andegave Communication, leading to the French Application Designer & Developer qualification (Concepteur Développeur d'Applications).",
       },
       cefii: {
         title: 'Web & Mobile Developer diploma',
@@ -146,10 +157,15 @@ export const en: Dict = {
         org: 'University of Angers — Faculty of Science',
         text: 'Foundations in algorithms, mathematics and programming.',
       },
+      andegave: {
+        title: 'WordPress web developer — Work-study',
+        org: 'Andegave Communication · since September 2026',
+        text: "Custom WordPress themes and PHP plugins for the agency's client websites, including La Bourbansais and the ZooParc de Trégomeur.",
+      },
       freelance: {
         title: 'Website creation — Freelance',
         org: 'Ateliers Angevins',
-        text: 'Redesign of the association website with an admin area (Markdown articles, events). React, Next.js, Tailwind, Prisma, Neon, Cloudinary, Vercel.',
+        text: 'Redesign of the association website with an admin area (Markdown articles, events). React, Next.js, Tailwind, Prisma, Neon, Cloudinary, Netlify.',
       },
       epheria: {
         title: 'Web developer internship',
@@ -182,7 +198,7 @@ export const en: Dict = {
     eyebrow: 'Contact',
     title: 'Let’s work together',
     subtitle:
-      "I'm looking for a work-study contract in web development for 2026-2027. A question, a project, an opportunity: my inbox is open.",
+      "I'm currently on a work-study contract at Andegave Communication. A question, a project, an opportunity for what comes next: my inbox is open.",
     emailLabel: 'E-mail',
     phoneLabel: 'Phone',
     cta: 'Email me',

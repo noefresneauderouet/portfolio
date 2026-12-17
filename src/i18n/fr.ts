@@ -2,7 +2,7 @@ export const fr = {
   meta: {
     title: 'Noé Fresneau Derouet — Développeur web full-stack',
     description:
-      "Développeur web full-stack junior basé à Angers. React, Next.js, TypeScript, PHP. En recherche d'une alternance pour 2026-2027.",
+      "Développeur web full-stack junior basé à Angers, en alternance chez Andegave Communication. WordPress, PHP, React, Next.js, TypeScript.",
     langLabel: 'EN',
     langTitle: 'Switch to English',
   },
@@ -16,7 +16,7 @@ export const fr = {
     menu: 'Menu',
   },
   hero: {
-    badge: 'Disponible pour une alternance · 2026-2027',
+    badge: 'En alternance chez Andegave Communication',
     role: 'Développeur web full-stack',
     tagline:
       "Junior, autonome et curieux. J'aime apprendre, résoudre des problèmes et livrer des interfaces qui tiennent la route.",
@@ -30,13 +30,13 @@ export const fr = {
     eyebrow: 'À propos',
     title: 'Un peu plus que du code',
     p1: "Je suis autonome et j'ai une forte capacité d'apprentissage. Ce qui me motive, c'est de résoudre des problèmes concrets et d'innover — passer d'un besoin flou à une application qui marche vraiment.",
-    p2: "Aujourd'hui je termine un titre Développeur Web et Web Mobile chez cefii et je poursuis en 3ᵉ année de Bachelor Développement Web à MyDigitalSchool, en alternance. J'ai déjà livré un site associatif complet en freelance et une PWA de messagerie en entreprise.",
+    p2: "Je suis en 3ᵉ année de bachelor à MyDigitalSchool, pour le titre Concepteur Développeur d'Applications, et en alternance depuis septembre 2026 chez Andegave Communication, une agence angevine où je développe des sites WordPress pour ses clients : thèmes personnalisés et plugins en PHP. Avant ça, j'ai suivi le titre Développeur Web et Web Mobile chez cefii, livré un site associatif complet en freelance et une PWA de messagerie en stage.",
     p3: "En dehors du clavier : du foot en club depuis tout petit, et du Rocket League (GC3). Dans les deux cas, la même chose me plaît — progresser jusqu'à ce que ça devienne propre.",
     factsTitle: 'En bref',
     facts: [
       { label: 'Localisation', value: 'Angers (49)' },
       { label: 'Mobilité', value: 'Permis B' },
-      { label: 'Recherche', value: 'Alternance 2026-2027' },
+      { label: 'Alternance', value: 'Andegave Communication' },
       { label: 'Langues', value: 'Français · Anglais' },
     ],
     softTitle: 'Soft skills',
@@ -46,10 +46,10 @@ export const fr = {
   skills: {
     eyebrow: 'Compétences',
     title: 'Ma boîte à outils',
-    subtitle: 'Les technos que j’utilise au quotidien, en projet comme en formation.',
+    subtitle: 'Les technos que j’utilise au quotidien, en entreprise, en projet comme en formation.',
     groups: {
       frontend: { title: 'Front-end', hint: "Interfaces, animations, accessibilité" },
-      backend: { title: 'Back-end', hint: 'API, bases de données, authentification' },
+      backend: { title: 'Back-end', hint: 'API, CMS, bases de données, authentification' },
       tools: { title: 'Outils', hint: 'Versioning, conception, gestion de projet' },
       other: { title: 'Autres', hint: 'Mobile, temps réel, déploiement' },
     },
@@ -66,6 +66,17 @@ export const fr = {
     featured: 'À la une',
     stackLabel: 'Stack',
     items: {
+      andegave: {
+        title: 'Sites WordPress sur mesure',
+        context: 'Alternance · Andegave Communication',
+        summary:
+          "Développement des sites WordPress des clients de l'agence, du thème jusqu'aux fonctionnalités sur mesure.",
+        details: [
+          'Thèmes WordPress personnalisés, développés pour chaque client.',
+          'Plugins sur mesure en PHP pour ajouter les fonctionnalités dont les clients ont besoin.',
+          "Travail en équipe sur les sites de nombreux clients de l'agence, dont le Château et Parc zoologique de La Bourbansais et le ZooParc de Trégomeur.",
+        ],
+      },
       ateliersangevins: {
         title: 'Ateliers Angevins',
         context: 'Freelance',
@@ -133,9 +144,9 @@ export const fr = {
     sideSubtitle: 'Des jobs qui m’ont appris la rigueur, le rythme et la relation client.',
     items: {
       mds: {
-        title: 'Bachelor Développement Web (Bac+3)',
+        title: "Bachelor 3 · Titre Concepteur Développeur d'Applications (Bac+3)",
         org: 'MyDigitalSchool',
-        text: '3ᵉ année de bachelor développement web, en alternance.',
+        text: "3ᵉ année de bachelor en alternance chez Andegave Communication, qui prépare au titre Concepteur Développeur d'Applications.",
       },
       cefii: {
         title: 'Titre Développeur Web et Web Mobile (Bac+2)',
@@ -146,6 +157,11 @@ export const fr = {
         title: 'L1 Licence Mathématiques / Informatique',
         org: "Université d'Angers — Faculté des sciences",
         text: 'Bases en algorithmique, mathématiques et programmation.',
+      },
+      andegave: {
+        title: 'Développeur web WordPress — Alternance',
+        org: 'Andegave Communication · depuis septembre 2026',
+        text: "Thèmes WordPress personnalisés et plugins en PHP pour les sites des clients de l'agence, dont La Bourbansais et le ZooParc de Trégomeur.",
       },
       freelance: {
         title: 'Création de site web — Freelance',
@@ -183,7 +199,7 @@ export const fr = {
     eyebrow: 'Contact',
     title: 'On travaille ensemble ?',
     subtitle:
-      "Je cherche une alternance pour l'année 2026-2027 en développement web. Une question, un projet, une opportunité : ma boîte mail est ouverte.",
+      "Je suis en alternance chez Andegave Communication. Une question, un projet, une opportunité pour la suite : ma boîte mail est ouverte.",
     emailLabel: 'E-mail',
     phoneLabel: 'Téléphone',
     cta: 'M’écrire',

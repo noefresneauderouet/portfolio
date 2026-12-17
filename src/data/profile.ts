@@ -35,7 +35,7 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     id: 'backend',
-    items: ['PHP', 'Symfony', 'Node.js', 'SQL', 'NoSQL', 'Prisma', 'API REST', 'WebSocket'],
+    items: ['PHP', 'WordPress', 'Symfony', 'Node.js', 'SQL', 'NoSQL', 'Prisma', 'API REST', 'WebSocket'],
   },
   {
     id: 'tools',
@@ -55,6 +55,7 @@ export const marquee = [
   'Tailwind CSS',
   'Node.js',
   'PHP',
+  'WordPress',
   'Symfony',
   'MySQL',
   'Prisma',
@@ -73,6 +74,17 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+  {
+    id: 'andegave',
+    year: '2026',
+    accent: 'cyan',
+    featured: true,
+    links: [
+      { label: 'La Bourbansais', href: 'https://www.labourbansais.com' },
+      { label: 'ZooParc de Trégomeur', href: 'https://www.zoo-tregomeur.com' },
+    ],
+    stack: ['WordPress', 'PHP', 'JavaScript', 'HTML', 'CSS', 'MySQL'],
+  },
   {
     id: 'ateliersangevins',
     year: '2026',
@@ -144,6 +156,7 @@ export const education: TimelineEntry[] = [
 ];
 
 export const experience: TimelineEntry[] = [
+  { id: 'andegave', period: '2026 — 2027', kind: 'work' },
   { id: 'freelance', period: '2026', kind: 'work' },
   { id: 'epheria', period: '2026', kind: 'work' },
 ];
