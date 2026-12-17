@@ -85,7 +85,7 @@ export const en: Dict = {
         details: [
           'Admin area to write articles in Markdown and publish events.',
           'Neon (Postgres) database managed with Prisma, images stored on Cloudinary.',
-          'Hosting and continuous deployment on Netlify.',
+          'Hosting and continuous deployment on Vercel.',
         ],
       },
       epheria: {
@@ -164,7 +164,7 @@ export const en: Dict = {
       freelance: {
         title: 'Website creation — Freelance',
         org: 'Ateliers Angevins',
-        text: 'Redesign of the association website with an admin area (Markdown articles, events). React, Next.js, Tailwind, Prisma, Neon, Cloudinary, Netlify.',
+        text: 'Redesign of the association website with an admin area (Markdown articles, events). React, Next.js, Tailwind, Prisma, Neon, Cloudinary, Vercel.',
       },
       epheria: {
         title: 'Web developer internship',

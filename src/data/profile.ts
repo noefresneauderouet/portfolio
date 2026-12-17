@@ -91,7 +91,7 @@ export const projects: Project[] = [
     accent: 'violet',
     featured: true,
     links: [{label: 'Voir le site', href: 'https://ateliersangevins.org'}],
-    stack: ['React', 'Next.js', 'Tailwind CSS', 'Prisma', 'Neon (Postgres)', 'Cloudinary', 'Netlify'],
+    stack: ['React', 'Next.js', 'Tailwind CSS', 'Prisma', 'Neon (Postgres)', 'Cloudinary', 'Vercel'],
   },
   {
     id: 'epheria',

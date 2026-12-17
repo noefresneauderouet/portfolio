@@ -84,7 +84,7 @@ export const fr = {
         details: [
           "Espace d'administration permettant de rédiger des articles en Markdown et de créer des événements.",
           'Base de données Neon (Postgres) pilotée avec Prisma, images stockées sur Cloudinary.',
-          'Hébergement et déploiement continu sur Netlify.',
+          'Hébergement et déploiement continu sur Vercel.',
         ],
       },
       epheria: {
@@ -165,7 +165,7 @@ export const fr = {
       freelance: {
         title: 'Création de site web — Freelance',
         org: 'Ateliers Angevins',
-        text: "Refonte du site de l'association avec espace admin (articles Markdown, événements). React, Next.js, Tailwind, Prisma, Neon, Cloudinary, Netlify.",
+        text: "Refonte du site de l'association avec espace admin (articles Markdown, événements). React, Next.js, Tailwind, Prisma, Neon, Cloudinary, Vercel.",
       },
       epheria: {
         title: 'Stage développeur web',
