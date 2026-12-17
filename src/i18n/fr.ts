@@ -16,7 +16,7 @@ export const fr = {
     menu: 'Menu',
   },
   hero: {
-    badge: 'En alternance chez Andegave Communication',
+    badge: 'En alternance chez Andegave · Dispo en freelance',
     role: 'Développeur web full-stack',
     tagline:
       "Junior, autonome et curieux. J'aime apprendre, résoudre des problèmes et livrer des interfaces qui tiennent la route.",
@@ -29,9 +29,8 @@ export const fr = {
   about: {
     eyebrow: 'À propos',
     title: 'Un peu plus que du code',
-    p1: "Je suis autonome et j'ai une forte capacité d'apprentissage. Ce qui me motive, c'est de résoudre des problèmes concrets et d'innover — passer d'un besoin flou à une application qui marche vraiment.",
-    p2: "Je suis en 3ᵉ année de bachelor à MyDigitalSchool, pour le titre Concepteur Développeur d'Applications, et en alternance depuis septembre 2026 chez Andegave Communication, une agence angevine où je développe des sites WordPress pour ses clients : thèmes personnalisés et plugins en PHP. Avant ça, j'ai suivi le titre Développeur Web et Web Mobile chez cefii, livré un site associatif complet en freelance et une PWA de messagerie en stage.",
-    p3: "En dehors du clavier : du foot en club depuis tout petit, et du Rocket League (GC3). Dans les deux cas, la même chose me plaît — progresser jusqu'à ce que ça devienne propre.",
+    p1: "Je suis en 3ᵉ année de bachelor à MyDigitalSchool, pour le titre Concepteur Développeur d'Applications, et en alternance depuis septembre 2026 chez Andegave Communication, une agence angevine où je développe des sites WordPress pour ses clients : thèmes personnalisés et plugins en PHP. Avant ça, j'ai suivi le titre Développeur Web et Web Mobile chez cefii, livré un site associatif complet en freelance et une PWA de messagerie en stage.",
+    p2: "En dehors du clavier : du foot en club depuis tout petit, et du Rocket League (GC3). Dans les deux cas, la même chose me plaît — progresser jusqu'à ce que ça devienne propre.",
     factsTitle: 'En bref',
     facts: [
       { label: 'Localisation', value: 'Angers (49)' },
@@ -199,7 +198,7 @@ export const fr = {
     eyebrow: 'Contact',
     title: 'On travaille ensemble ?',
     subtitle:
-      "Je suis en alternance chez Andegave Communication. Une question, un projet, une opportunité pour la suite : ma boîte mail est ouverte.",
+      "En alternance chez Andegave Communication, je travaille aussi en freelance : création ou refonte de site, application web, je suis disponible pour vos projets. Une question, une opportunité : ma boîte mail est ouverte.",
     emailLabel: 'E-mail',
     phoneLabel: 'Téléphone',
     cta: 'M’écrire',

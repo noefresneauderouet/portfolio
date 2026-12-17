@@ -18,7 +18,7 @@ export const en: Dict = {
     menu: 'Menu',
   },
   hero: {
-    badge: 'Work-study at Andegave Communication',
+    badge: 'Work-study at Andegave · Available for freelance',
     role: 'Full-stack web developer',
     tagline:
       'Junior, self-driven and curious. I like learning, solving real problems and shipping interfaces that hold up.',
@@ -31,9 +31,8 @@ export const en: Dict = {
   about: {
     eyebrow: 'About',
     title: 'A bit more than code',
-    p1: 'I work independently and I learn fast. What drives me is solving concrete problems and building things — going from a fuzzy need to an application that actually works.',
-    p2: "I'm in the third year of a bachelor at MyDigitalSchool, working towards the Application Designer & Developer qualification. Since September 2026 I've been an apprentice at Andegave Communication, an agency in Angers, where I build WordPress websites for its clients: custom themes and PHP plugins. Before that, I took the Web & Mobile Developer diploma at cefii, shipped a full association website as a freelancer and built a messaging PWA during an internship.",
-    p3: "Away from the keyboard: football in a club since I was a kid, and Rocket League (GC3). Same thing appeals to me in both — keep improving until it gets clean.",
+    p1: "I'm in the third year of a bachelor at MyDigitalSchool, working towards the Application Designer & Developer qualification. Since September 2026 I've been an apprentice at Andegave Communication, an agency in Angers, where I build WordPress websites for its clients: custom themes and PHP plugins. Before that, I took the Web & Mobile Developer diploma at cefii, shipped a full association website as a freelancer and built a messaging PWA during an internship.",
+    p2: "Away from the keyboard: football in a club since I was a kid, and Rocket League (GC3). Same thing appeals to me in both — keep improving until it gets clean.",
     factsTitle: 'At a glance',
     facts: [
       { label: 'Location', value: 'Angers, France' },
@@ -198,7 +197,7 @@ export const en: Dict = {
     eyebrow: 'Contact',
     title: 'Let’s work together',
     subtitle:
-      "I'm currently on a work-study contract at Andegave Communication. A question, a project, an opportunity for what comes next: my inbox is open.",
+      "Alongside my work-study contract at Andegave Communication, I also work as a freelancer: a new website, a redesign, a web app, I'm available for your projects. A question, an opportunity: my inbox is open.",
     emailLabel: 'E-mail',
     phoneLabel: 'Phone',
     cta: 'Email me',
