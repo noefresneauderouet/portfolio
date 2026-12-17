@@ -16,7 +16,7 @@ export const fr = {
     menu: 'Menu',
   },
   hero: {
-    badge: 'En alternance chez Andegave Communication',
+    badge: 'En alternance chez Andegave · Dispo en freelance',
     role: 'Développeur web full-stack',
     tagline:
       "Junior, autonome et curieux. J'aime apprendre, résoudre des problèmes et livrer des interfaces qui tiennent la route.",

@@ -18,7 +18,7 @@ export const en: Dict = {
     menu: 'Menu',
   },
   hero: {
-    badge: 'Work-study at Andegave Communication',
+    badge: 'Work-study at Andegave · Available for freelance',
     role: 'Full-stack web developer',
     tagline:
       'Junior, self-driven and curious. I like learning, solving real problems and shipping interfaces that hold up.',
