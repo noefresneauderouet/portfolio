@@ -198,7 +198,7 @@ export const fr = {
     eyebrow: 'Contact',
     title: 'On travaille ensemble ?',
     subtitle:
-      "Je suis en alternance chez Andegave Communication. Une question, un projet, une opportunité pour la suite : ma boîte mail est ouverte.",
+      "En alternance chez Andegave Communication, je travaille aussi en freelance : création ou refonte de site, application web, je suis disponible pour vos projets. Une question, une opportunité : ma boîte mail est ouverte.",
     emailLabel: 'E-mail',
     phoneLabel: 'Téléphone',
     cta: 'M’écrire',

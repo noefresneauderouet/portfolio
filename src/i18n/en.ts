@@ -197,7 +197,7 @@ export const en: Dict = {
     eyebrow: 'Contact',
     title: 'Let’s work together',
     subtitle:
-      "I'm currently on a work-study contract at Andegave Communication. A question, a project, an opportunity for what comes next: my inbox is open.",
+      "Alongside my work-study contract at Andegave Communication, I also work as a freelancer: a new website, a redesign, a web app, I'm available for your projects. A question, an opportunity: my inbox is open.",
     emailLabel: 'E-mail',
     phoneLabel: 'Phone',
     cta: 'Email me',
