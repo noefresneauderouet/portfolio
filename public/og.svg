@@ -42,12 +42,12 @@
     <text x="80" y="300" font-size="92" font-weight="700" fill="#e8eaf4" letter-spacing="-3">NOÉ FRESNEAU</text>
     <text x="80" y="396" font-size="92" font-weight="700" fill="url(#text)" letter-spacing="-3">DEROUET</text>
 
-    <text x="80" y="470" font-size="30" fill="#9aa3bd">Développeur web full-stack · React · Next.js · TypeScript · PHP</text>
+    <text x="80" y="470" font-size="30" fill="#9aa3bd">Développeur web full-stack · WordPress · PHP · React · Next.js</text>
 
     <g transform="translate(80 512)">
-      <rect width="386" height="46" rx="23" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.14" />
+      <rect width="468" height="46" rx="23" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.14" />
       <circle cx="26" cy="23" r="5" fill="#22d3ee" />
-      <text x="46" y="29" font-size="18" fill="#e8eaf4">Disponible pour une alternance · 2026-2027</text>
+      <text x="46" y="29" font-size="18" fill="#e8eaf4">En alternance chez Andegave Communication</text>
     </g>
   </g>
 </svg>
